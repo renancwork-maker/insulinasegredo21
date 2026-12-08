@@ -1,7 +1,7 @@
 /* Link oficial do plano Premium R$ 67. Mantém parâmetros da campanha na saída. */
 (function () {
   'use strict';
-  var TARGET = 'https://pay.wiapy.com/v9cVKwDK5_GC';
+  var TARGET = 'https://pay.cakto.com.br/36w7f39_1429404';
   var KEY = 'clube_segredo_campanha_v1';
   var allowed = /^(utm_[a-z0-9_]+|gclid|gbraid|wbraid|fbclid|msclkid|ttclid)$/i;
   function read() {
